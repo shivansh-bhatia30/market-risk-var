@@ -1,0 +1,75 @@
+{
+  "demo_data": false,
+  "days_backtested": 2214,
+  "latest_var_es_rs": {
+    "Historical": 243356,
+    "Parametric": 201999,
+    "EWMA": 119324,
+    "GARCH-t": 197964,
+    "Monte Carlo": 202820,
+    "ES_97.5_hist": 257512,
+    "ES_97.5_param": 203007
+  },
+  "backtest": [
+    {
+      "Model": "Historical",
+      "Exceptions": 22,
+      "Expected": 22.1,
+      "Exception rate": "0.99%",
+      "Kupiec p": 0.976,
+      "Christoffersen p": 0.018,
+      "Last-250d exceptions": 1,
+      "Basel zone": "Green",
+      "Avg VaR (Rs lakh)": 2.86,
+      "COVID-window exceptions": 7
+    },
+    {
+      "Model": "Parametric",
+      "Exceptions": 32,
+      "Expected": 22.1,
+      "Exception rate": "1.45%",
+      "Kupiec p": 0.048,
+      "Christoffersen p": 0.01,
+      "Last-250d exceptions": 4,
+      "Basel zone": "Green",
+      "Avg VaR (Rs lakh)": 2.38,
+      "COVID-window exceptions": 9
+    },
+    {
+      "Model": "EWMA",
+      "Exceptions": 40,
+      "Expected": 22.1,
+      "Exception rate": "1.81%",
+      "Kupiec p": 0.001,
+      "Christoffersen p": 0.225,
+      "Last-250d exceptions": 3,
+      "Basel zone": "Green",
+      "Avg VaR (Rs lakh)": 2.24,
+      "COVID-window exceptions": 5
+    },
+    {
+      "Model": "GARCH-t",
+      "Exceptions": 35,
+      "Expected": 22.1,
+      "Exception rate": "1.58%",
+      "Kupiec p": 0.011,
+      "Christoffersen p": 0.583,
+      "Last-250d exceptions": 1,
+      "Basel zone": "Green",
+      "Avg VaR (Rs lakh)": 2.26,
+      "COVID-window exceptions": 6
+    },
+    {
+      "Model": "Monte Carlo",
+      "Exceptions": 32,
+      "Expected": 22.1,
+      "Exception rate": "1.45%",
+      "Kupiec p": 0.048,
+      "Christoffersen p": 0.01,
+      "Last-250d exceptions": 4,
+      "Basel zone": "Green",
+      "Avg VaR (Rs lakh)": 2.38,
+      "COVID-window exceptions": 9
+    }
+  ]
+}

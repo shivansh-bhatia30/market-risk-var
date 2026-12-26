@@ -1,0 +1,6 @@
+Model,Exceptions,Expected,Exception rate,Kupiec p,Christoffersen p,Last-250d exceptions,Basel zone,Avg VaR (Rs lakh),COVID-window exceptions
+Historical,22,22.1,0.99%,0.976,0.018,1,Green,2.86,7
+Parametric,32,22.1,1.45%,0.048,0.01,4,Green,2.38,9
+EWMA,40,22.1,1.81%,0.001,0.225,3,Green,2.24,5
+GARCH-t,35,22.1,1.58%,0.011,0.583,1,Green,2.26,6
+Monte Carlo,32,22.1,1.45%,0.048,0.01,4,Green,2.38,9
